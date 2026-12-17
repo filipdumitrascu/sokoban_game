@@ -1,6 +1,7 @@
-# Project 1 Artificial Intelligence - Sokoban
+# Sokoban Solver
 
-#### Dumitrascu Filip-Teodor 333CA
+A Sokoban solver in Python that compares **Beam Search** and **LRTA\*** with several heuristics,
+with GIFs of the solutions they find.
 
 ## Content
 1. [Introduction](#introduction)
@@ -43,7 +44,7 @@ but with what it has "learned" so far. (i.e., the unmodified heuristic table)
 - If the heuristics do not guide it well, the algorithm can become very slow. 
 - Without the previous optimization (restart), on large maps: `hard_map1`, `large_map2`,
 `super_hard_map1` without pull moves, the algorithm does not find a solution (implemented
-in the skeleton but does not follow the rules of the game). However, it is possible to find
+in the starter code but does not follow the rules of the game). However, it is possible to find
 if a more complex heuristic than the known ones is used. (There may be
 overfitting on tests, details in the next section)
 
